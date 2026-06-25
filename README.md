@@ -1,5 +1,5 @@
  # 💫 About Me:
-AWS DevOps........<br>Freelancing(AWS)
+AWS DevOps........
 
 
 # 💻 Tech Stack:
